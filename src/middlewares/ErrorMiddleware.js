@@ -1,3 +1,4 @@
+// src/middlewares/ErrorMiddleware.js
 const config = require('../config');
 
 const ErrorMiddleware = (err, req, res, next) => {

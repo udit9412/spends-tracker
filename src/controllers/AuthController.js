@@ -1,3 +1,4 @@
+// src/controllers/AuthController.js
 const AuthService = require('../services/AuthService');
 const TokenService = require('../services/TokenService');
 const TokenRepository = require('../services/TokenRepository');

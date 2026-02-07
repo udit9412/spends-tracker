@@ -1,3 +1,4 @@
+// src/services/AIParserService.js
 const { GoogleGenerativeAI } = require('@google/generative-ai');
 const config = require('../config');
 

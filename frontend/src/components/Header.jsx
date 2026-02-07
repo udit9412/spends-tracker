@@ -1,3 +1,4 @@
+// frontend/src/components/Header.jsx
 import React, { useState } from 'react';
 import { RefreshCw, LogOut, User } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
