@@ -1,3 +1,4 @@
+// frontend/src/components/SpreadsheetTable.jsx
 import React from 'react';
 import { spreadsheetService } from '../services/api';
 

@@ -1,3 +1,4 @@
+// src/middlewares/AuthMiddleware.js
 const jwt = require('jsonwebtoken');
 const config = require('../config');
 

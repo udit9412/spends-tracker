@@ -1,4 +1,4 @@
-// transaction-parser.js
+// src/utils/transaction-parser.js
 const PARSER_REGISTRY = [
   {
     bankName: 'HDFC',

@@ -1,3 +1,4 @@
+// src/services/UserService.js
 const { db, admin } = require('../db/firestore');
 
 const USERS_COLLECTION = 'users';

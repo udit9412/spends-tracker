@@ -1,3 +1,4 @@
+// frontend/src/components/GoogleConnectIntro.jsx
 import React from 'react';
 import { Mail, ShieldCheck, Zap, Layout, ArrowRight } from 'lucide-react';
 

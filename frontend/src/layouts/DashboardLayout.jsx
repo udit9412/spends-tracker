@@ -1,3 +1,4 @@
+// frontend/src/layouts/DashboardLayout.jsx
 import React from 'react';
 import Header from '../components/Header';
 

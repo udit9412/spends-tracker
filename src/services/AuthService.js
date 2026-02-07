@@ -1,3 +1,4 @@
+// src/services/AuthService.js
 const bcrypt = require('bcryptjs');
 const validator = require('validator');
 const UserService = require('./UserService');
